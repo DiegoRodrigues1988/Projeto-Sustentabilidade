@@ -1,0 +1,35 @@
+<!-- carbono.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Carbono</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Calculadora de Emissão de CO2</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="dicas.html">Dicas</a></li>
+                <li><a href="carbono.html">Calculadora de Carbono</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="carbono">
+        <h2>Quantos quilômetros você dirige por mês?</h2>
+        <input type="number" id="km" placeholder="Ex: 300">
+        <button onclick="calcularCO2()">Calcular</button>
+        <p id="resultado"></p>
+    </main>
+
+    <footer>
+        <p>Aluno: Seu Nome | Curso: UNIVESP | Ano: 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
